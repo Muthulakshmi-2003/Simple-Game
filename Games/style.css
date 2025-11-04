@@ -1,0 +1,184 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+/* Arrow icon */
+.arrow_img{
+     display: none;
+     z-index: 2;
+      width: 5%;
+    height: 8%;
+   
+}
+
+body{
+     background-color: rgb(212, 173, 201);
+
+}
+
+.header_face{
+   
+    text-align: center;
+    margin: 40px;
+}
+.header_face h1{
+    color: rgb(80, 80, 209);
+   -webkit-text-stroke: 2px navy;
+}
+.header_face h4{
+    margin: 40px;
+    color: rgb(62, 20, 101);
+    font-size: x-large;
+    -webkit-text-stroke: 1px rgb(11, 29, 50);
+}
+.header_face button{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+    padding-top:10px ;
+    border-radius: 20px;
+    background-color: rgb(63, 44, 185);
+    color: blanchedalmond;
+    font-size: x-large;
+    box-shadow: 10px 5px 5px black;
+}
+.header_face button:hover{
+    background-color: rgb(232, 89, 113);
+    color: rgb(42, 30, 53);
+      font-size: x-large;
+}
+.header_face img{
+    position: fixed;
+top: 20px;
+left: 30px;
+cursor: pointer;
+
+
+}
+.overlay{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:0px;
+    left: 0px;
+    opacity: 0.5;
+    z-index: 1;
+    display:none; 
+}
+
+.popup{
+    position: absolute;
+    z-index: 2;
+    background-color: white;
+    border-radius: 5px;
+    width: 40%;
+    padding: 20px;
+    left: 30%;
+    top: 20%;
+    padding-bottom: 20px;
+    display: none;
+    text-align: center;
+
+}
+
+.popup h1{
+    margin: 20px;
+    color: rgb(101, 206, 171);
+    -webkit-text-stroke: 2px rgb(17, 23, 24);
+
+}
+.popup h5{
+    margin: 20px;
+    color:black;
+
+}
+.popup button{
+      padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+    padding-top:10px ;
+    border-radius: 20px;
+    background-color: rgb(45, 11, 88);
+    color: blanchedalmond;
+    font-size: x-large;
+    box-shadow: 10px 5px 5px rgb(157, 44, 183);
+}
+
+/* Ready to play */
+.game_start{
+    position: absolute;
+    z-index: 3;
+    background-color: white;
+    border-radius: 5px;
+    width: 40%;
+    padding: 20px;
+    left: 30%;
+      top: 20%;
+    padding-bottom: 20px;
+    display: none;
+    text-align: center;
+}
+.game_start h1{
+    margin: 20px;
+    color: rgb(101, 206, 171);
+    -webkit-text-stroke: 2px rgb(17, 23, 24);
+}
+.game_start h4{
+     margin: 20px;
+    color:black;
+}
+.game_start input{
+    width: 50% ;
+    padding: 5px;
+}
+.game_start button{
+        padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 10px;
+    padding-top:10px ;
+    border-radius: 20px;
+    background-color: rgb(45, 11, 88);
+    color: blanchedalmond;
+    font-size: x-large;
+    box-shadow: 10px 5px 5px rgb(157, 44, 183);
+
+}
+
+/* Ready to play a next part */
+.result{
+    position: absolute;
+    z-index: 3;
+    background-color: white;
+    border-radius: 5px;
+    width: 40%;
+    padding: 20px;
+    left: 30%;
+     top: 20%;
+     height: 50%;
+    padding-bottom: 20px;
+    display: none;
+  
+  white-space: pre-line; /* makes \n work like line breaks */
+
+
+}
+.result h1{
+    margin: 20px;
+    color: rgb(101, 206, 171);
+    -webkit-text-stroke: 2px rgb(17, 23, 24);
+}
+.result h3{
+    
+    color:rgb(179, 72, 72);
+
+}
+.result h2{
+     margin: 10px;
+    color:rgb(28, 66, 109);
+
+}
+
+

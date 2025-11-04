@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone,Paper Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+   
+    <!-- Header face -->
+     <div class="header_face">
+    <h1>Rock , Paper , Scissor Game</h1>
+    <h4>Please Click To Play a Game...</h4>
+    <button id="btn_1">Click Here!!!</button>
+     <!-- arrow back icon -->
+      <img src="./left-arrow.png" alt="Arrow icon"  class="arrow_img" onclick="goBack()">
+    </div>
+
+    <!--game start-->
+    <div class="overlay"></div>
+    <div class="popup">
+        <h1>Welcome To HandShake Game World...</h1>
+        <h5>Instruction: Users To Give a One Input .It Means Give a One Option Stone Or Paper Or Scissor.And then Must to Declare a Correct Spelling .</h5>
+        <button id="btn_2">Are You Ready To Play?</button>
+    </div>
+<!--Ready to play -->
+<div class="game_start">
+    <h1>Rock , Paper , Scissor Gaming world</h1>
+    <h4>Please Select "Rock" Or  "Paper" Or "Scissor"</h4>
+    <input id="input_form" placeholder="Enter the Option" required>
+    <button  id="okbtn">Ok</button>
+</div>
+
+<!--Ready to play next part-->
+<div class="result" >
+    <h1>Rock , Paper , Scissor Gaming world</h1>
+    <h3 id="computerChoice"> </h3>
+    <h3 id="yourChoice"> </h3>
+    <h2 id="final" ></h2>
+</div>
+<div id="emojiBox"></div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
